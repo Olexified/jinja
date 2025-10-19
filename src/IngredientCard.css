@@ -1,0 +1,25 @@
+.ingredient-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.5rem;
+  max-width: 300px;
+  background-color: #f8fff4;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 128, 0, 0.1);
+  margin: 1rem;
+  text-align: center;
+}
+
+.ingredient-img {
+  width: 100%;
+  border-radius: 10px;
+  height: 180px;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+.ingredient-text h3 {
+  color: #0a4f20;
+  margin-bottom: 0.5rem;
+}

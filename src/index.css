@@ -1,0 +1,130 @@
+/* import React from 'react';
+import 'bootstrap/dist/css/bootstrap.min.css';
+import IngredientCard from './components/IngredientCard';
+
+function App() {
+  const ingredients = [
+    {
+      name: "Cnestis ferruginea",
+      image: "cnestis.jpg",
+      description: "Traditionally used in African medicine to treat inflammation, skin conditions, and infections. It’s rich in antioxidants and believed to support kidney function.",
+      wiki: 'https://en.wikipedia.org/wiki/Cnestis_ferruginea'
+    },
+    {
+      name: "Carpolobia alba",
+      image: "carpolobia.jpeg",
+      description: "Known for its aphrodisiac and tonic properties. It's used in herbal remedies to improve energy, liver health, and detoxification.",
+      wiki: 'https://en.wikipedia.org/wiki/Carpolobia'
+    },
+    {
+      name: "Heliotropium indicum",
+      image: 'helio.jpg',
+      description: "Used for wound healing, anti-inflammatory purposes, and detox. Often included in herbal remedies for its antimicrobial effects.",
+      wiki: 'https://en.wikipedia.org/wiki/Heliotropium_indicum'
+    },
+    
+  ];
+
+  return (
+    <div>
+      {/* ✅ Navbar with Scroll Buttons *
+      <nav className="navbar navbar-expand-lg navbar-dark" style={{ backgroundColor: '#2e7d32' }}>
+        <div className="container d-flex justify-content-between align-items-center">
+          <a className="navbar-brand fw-bold text-white" href="#">Multistream Ltd.</a>
+          <div>
+            <a href="#why-use" className="btn btn-danger me-2">Why Use?</a>
+            <a href="#where-to-buy" className="btn btn-danger">Where to Buy</a>
+          </div>
+        </div>
+      </nav>
+
+      {/* ✅ Hero Section *
+      <section className="bg-light py-5" id="why-use">
+        <div className="container">
+          <div className="row align-items-center">
+            <div className="col-md-6">
+              <h1 className="display-5 fw-bold text-danger">JINJA <span className="text-success">HERBAL EXTRACTS</span></h1>
+              <p className="lead mt-3 border-start ps-3 border-3 border-success">
+                Improved Health with the powerful combination of Roots and Herbs
+              </p>
+              <ul className="list-unstyled mt-4 fs-5">
+                <li className="mb-2">🍃 Enhances the immune system</li>
+                <li className="mb-2">🍃 Fights: bacterial, fungi, viral & parasitic diseases</li>
+                <li className="mb-2">🍃 Good for the treatment of pile</li>
+                <li className="mb-2">🍃 Combats infections & E.T.C</li>
+              </ul>
+            </div>
+            <div className="col-md-6 text-center">
+              <img
+                src="ec3ae0d4-78d6-4f97-b2f7-6008d203a40a.jpeg"
+                alt="Jinja Herbal Extracts"
+                className="img-fluid rounded"
+                style={{ maxHeight: "400px" }}
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ✅ Why Drink Jinja + Testimonials Section 
+      <section id="why-drink" className="bg-light py-5">
+        <div className="container">
+          <h2 className="text-center text-success fw-bold mb-4">Why Drink Jinja?</h2>
+          <p className="text-center fs-5 mb-5 text-muted">
+            True stories. Real healing. Here’s what our customers are saying about the natural power of Jinja Herbal Extracts.
+          </p>
+
+          <div className="row g-4">
+            <div className="col-md-6">
+              <div className="card shadow-sm border-0 h-100">
+                <div className="card-body">
+                  <p className="card-text fs-6" style={{ fontStyle: 'italic', fontFamily: 'Georgia, serif' }}>
+                    "The kidney stones is no longer there again. Ma please thank God for me because I don't know how to thank God enough.
+                    <br /><br />
+                    I pray that this healing will remain permanently in Jesus Mighty name. Amen.
+                    <br />
+                    I pray that this Egyptian of kidney stones, I shall see no more in Jesus Mighty name. Amen.
+                    <br /><br />
+                    I'm really very happy. My husband's sugar is really coming down. Since we started taking Jinja, it has not gone up 400/300 again.
+                    <br />
+                    It's between 150 - 198. Mind you, this value is not fasting blood sugar ooh. It's round blood sugar test.
+                    <br /><br />
+                    I return all glory to God Almighty."
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div className="col-md-6">
+              <div className="card shadow-sm border-0 h-100">
+                <div className="card-body">
+                  <p className="card-text fs-6" style={{ fontStyle: 'italic', fontFamily: 'Georgia, serif' }}>
+                    "It's Jinja testimony O'clock!
+                    <br /><br />
+                    A customer that bought two big bottles of Jinja for her aunty that has been down with stroke just ordered for another 4 bottles.
+                    <br /><br />
+                    In her words: ‘Correctmama, this Jinja dey work ooo! My aunty don dey fit raise her hands, she don dey waka small small.’
+                    <br /><br />
+                    Lord, I'm grateful for the gift of Jinja."
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ✅ Where to Buy Section 
+      <section id="where-to-buy" className="bg-white py-5">
+        <div className="container">
+          <h2 className="text-center text-danger fw-bold mb-4">Where to Buy</h2>
+          <p className="text-center fs-5 text-muted">
+            You can purchase Jinja Herbal Extract from verified vendors, online platforms, or local herbal shops. Always look for our certified red seal to confirm authenticity.
+          </p>
+        </div>
+      </section>
+    </div>
+  );
+}
+
+export default App; */
